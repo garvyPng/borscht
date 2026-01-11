@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perfect Borscht</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="./assets/favicon.png" type="image/png" />
+
+    <!-- Inter Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="./assets/style.css" />
+</head>
+
+<body>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Perfect Borscht</h1>
+                <p>
+                    A rich, comforting soup with deep flavor, bright color and classic Eastern European soul.
+                </p>
+                <a href="#ingredients" class="hero-button">
+                    Get the recipe <span class="arrow">→</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Ingredients Section -->
+        <section id="ingredients" class="ingredients">
+            <h2>Ingredients (6 servings)</h2>
+
+            <div class="ingredients-grid">
+                <div class="ingredient">Beef<br />500 g</div>
+                <div class="ingredient">Beetroot<br />1 pcs</div>
+                <div class="ingredient">Potatoes<br />2 pcs</div>
+                <div class="ingredient">White cabbage<br />200 g</div>
+                <div class="ingredient">Carrot<br />1 pcs</div>
+                <div class="ingredient">Onion<br />1 pcs</div>
+                <div class="ingredient">Tomato paste<br />1 tbsp</div>
+                <div class="ingredient">Vegetable oil<br />2 tbsp</div>
+                <div class="ingredient">Vinegar<br />1 tsp</div>
+                <div class="ingredient">Bay leaf<br />1 pcs</div>
+                <div class="ingredient">Black pepper<br />3 pcs</div>
+                <div class="ingredient">Salt<br />2 tsp</div>
+                <div class="ingredient">Water<br />1.5 l</div>
+                <div class="ingredient">Fresh herbs<br />4 sprigs</div>
+                <div class="ingredient">Sour cream<br />2 tbsp</div>
+            </div>
+        </section>
+
+        <!-- Servings Adjustment Section -->
+        <section id="servings" class="servings">
+            <h2>Servings</h2>
+
+            <div class="servings-controls">
+                <button id="decrease-servings">−</button>
+                <span id="servings-count">6</span>
+                <button id="increase-servings">+</button>
+            </div>
+        </section>
+
+        <!-- Timer Section -->
+        <section id="timer" class="timer">
+            <div class="timer-card">
+                <div id="timer-display">00:00:00</div>
+
+                <div class="timer-presets">
+                    <button class="preset" data-minutes="40">40 min</button>
+                    <button class="preset" data-minutes="60">60 min</button>
+                    <button class="preset" data-minutes="90">90 min</button>
+                    <input type="number" id="custom-minutes" placeholder="Custom (min)" min="1" />
+                </div>
+
+                <div class="timer-controls">
+                    <button id="start-timer" class="btn-outline">Start</button>
+                    <button id="pause-timer" class="btn-outline">Pause</button>
+                    <button id="reset-timer" class="btn-solid">Reset</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timer Finished Popup -->
+        <div class="timer-popup" id="timer-popup">
+            <div class="timer-popup-content">
+                <p>Cooking time is over!</p>
+                <button id="close-popup">OK</button>
+            </div>
+        </div>
+
+        <!-- Cooking Steps Section -->
+        <section id="steps" class="steps">
+            <h2>Cooking Steps</h2>
+
+            <div class="steps-progress">
+                <div class="steps-progress-bar" id="steps-progress-bar"></div>
+            </div>
+
+            <div class="steps-list">
+                <div class="step">Prepare all ingredients and chop vegetables as described.</div>
+                <div class="step">Cut beef into large pieces.</div>
+                <div class="step">Place beef in cold water, bring to boil, skim foam, simmer 1.5 hours, add salt at the
+                    end.</div>
+                <div class="step">Peel and cut beetroot into strips.</div>
+                <div class="step">Peel and grate carrot on a coarse grater.</div>
+                <div class="step">Peel and finely chop onion.</div>
+                <div class="step">Shred cabbage.</div>
+                <div class="step">Peel and dice potatoes.</div>
+                <div class="step">In a pan, heat oil and sauté beetroot, carrot, and onion for 5–7 minutes.</div>
+                <div class="step">Add vinegar and tomato paste to the vegetables, cook 3–4 minutes more.</div>
+                <div class="step">Add potatoes and cabbage to boiling broth, cook 10 minutes.</div>
+                <div class="step">Add sautéed vegetables, bay leaf, and pepper, simmer 5–7 minutes.</div>
+                <div class="step">Let the borscht rest 10–15 minutes, chop fresh herbs.</div>
+                <div class="step">Serve borscht in bowls, add sour cream, sprinkle with herbs.</div>
+            </div>
+        </section>
+
+        <!-- Steps Completed Popup -->
+        <div class="steps-popup" id="steps-popup">
+            <div class="steps-popup-content">
+                <img src="./assets/images/borscht.png" alt="Borscht" />
+                <h3>Congratulations!</h3>
+                <p>Your borscht is ready. Enjoy!</p>
+                <button id="close-steps-popup">Awesome!</button>
+            </div>
+        </div>
+
+        <!-- Tips Section -->
+        <section id="tips" class="tips">
+            <h2>Tips</h2>
+
+            <div class="tips-grid">
+                <div class="tip">Add vinegar or lemon juice to keep borscht bright red.</div>
+                <div class="tip">Let borscht rest before serving — flavor improves.</div>
+                <div class="tip">Serve with sour cream and fresh dill.</div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="gallery">
+            <h2>Gallery</h2>
+
+            <div class="gallery-grid">
+                <img src="./assets/images/1.jpeg" alt="Borscht image 1" />
+                <img src="./assets/images/2.webp" alt="Borscht image 2" />
+                <img src="./assets/images/3.webp" alt="Borscht image 3" />
+                <img src="./assets/images/4.jpg" alt="Borscht image 4" />
+                <img src="./assets/images/5.jpg" alt="Borscht image 5" />
+                <img src="./assets/images/1.jpeg" alt="Borscht image 6" />
+                <img src="./assets/images/2.webp" alt="Borscht image 7" />
+                <img src="./assets/images/3.webp" alt="Borscht image 8" />
+                <img src="./assets/images/4.jpg" alt="Borscht image 9" />
+            </div>
+        </section>
+
+        <!-- Footer Section -->
+        <footer class="footer">
+            <p>Made with ❤️ for borscht lovers</p>
+        </footer>
+
+    </main>
+    <!-- Decorative Background Container -->
+    <div class="background-fixed"></div>
+
+
+    <!-- Script -->
+    <script src="./assets/main.js"></script>
+</body>
+
+</html>
